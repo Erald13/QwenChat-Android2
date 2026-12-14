@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_title">Erald Bot</string>
+    <string name="widget_new">New chat</string>
+    <string name="widget_explain">Explain</string>
+    <string name="widget_translate">Translate</string>
+    <string name="widget_write">Write</string>
+    <string name="widget_description">Start a chat or a quick prompt</string>
+</resources>
