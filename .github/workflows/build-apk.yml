@@ -55,6 +55,8 @@ jobs:
             libtool libssl-dev make patch pkg-config unzip wget zip zlib1g-dev libncurses-dev
           pip install --upgrade pip
           pip install "buildozer==1.6.0"
+          # Skip preview (rc) build-tools: buildozer 1.6.0 can't install them
+          sed -i 's/sorted(available_v_build_tools)\[-1\]/sorted(v for v in available_v_build_tools if not v.is_prerelease)[-1]/' "$(python -c 'import buildozer.targets.android as a; print(a.__file__)')"
 
       # ---- Android NDK (used for llama.cpp AND by buildozer) ---------------------------------
       - name: Cache Android NDK
